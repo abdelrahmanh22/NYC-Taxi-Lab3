@@ -1,0 +1,8 @@
+*.gz
+*.csv
+*.parquet
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.pem
